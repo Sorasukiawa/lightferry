@@ -13,14 +13,14 @@
 
 <p align="center">
   <a href="https://github.com/Sorasukiawa/lightferry/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/Sorasukiawa/lightferry?style=flat-square&label=versi%C3%B3n&labelColor=0B1A24&color=E2AC4A"></a>
-  <img alt="macOS 13 o posterior · Apple Silicon" src="https://img.shields.io/badge/macOS%2013%2B-Apple%20Silicon-143240?style=flat-square&logo=apple&logoColor=white&labelColor=0B1A24">
+  <img alt="macOS 13.1 o posterior · Apple Silicon" src="https://img.shields.io/badge/macOS%2013.1%2B-Apple%20Silicon-143240?style=flat-square&logo=apple&logoColor=white&labelColor=0B1A24">
   <img alt="Prueba gratuita · pago único" src="https://img.shields.io/badge/prueba%20gratuita-pago%20%C3%BAnico-143240?style=flat-square&labelColor=0B1A24">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.0.1/Lightferry_1.0.1_aarch64.dmg"><strong>Descargar v1.0.1 · Mac con chip de Apple</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.0/Lightferry_1.1.0_aarch64.dmg"><strong>Descargar v1.1.0 · Mac con chip de Apple</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/es/guides/">Guías de uso</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1">Novedades</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0">Novedades</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/es/pricing/">Comprar</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">Todas las versiones</a>
 </p>
@@ -156,7 +156,7 @@ XXH64 detecta diferencias de contenido, pero no es una firma criptográfica. Rev
 3. Define tus discos de trabajo y respaldo en Ajustes, crea un proyecto e inserta una tarjeta. Para material importante conserva la tarjeta original y otro respaldo fiable; formatea la tarjeta solo tras comprobar las copias.
 
 - **Chip**: chip de Apple (serie M)
-- **Sistema**: macOS 13 o posterior
+- **Sistema**: macOS 13.1 o posterior
 - **Almacenamiento**: se recomienda APFS para los discos de trabajo, respaldo y archivo. ExFAT puede usarse como destino si supera la comprobación de seguridad, y las tarjetas de cámara ExFAT funcionan como origen de solo lectura.
 
 Las tareas activas de volcado, copia de archivos o archivo impiden instalar actualizaciones mientras se ejecutan.
@@ -228,9 +228,9 @@ Actualmente solo es compatible con Mac con chip de Apple. Lightferry es un pago 
 
 </details>
 
-## Versión actual · v1.0.1
+## Versión actual · v1.1.0
 
-v1.0.1 es una versión de correcciones: los ajustes y preajustes sobreviven a un archivo dañado, una tarjeta ya volcada se puede releer en cuanto la vuelves a insertar, y las pantallas traducidas y los informes exportados ya no muestran chino simplificado. Lo principal de 1.0:
+v1.1.0 muestra en todas partes si cada tarjeta está lista para formatear: los avisos, la barra lateral, Tareas y tus proyectos indican el veredicto, y Proyectos estrena el filtro Requiere atención. La verificación por relectura es más rápida y no pierde velocidad en segundo plano, y la app funciona a 120 Hz en pantallas ProMotion. Ahora requiere macOS 13.1. Lo principal de 1.0:
 
 - Shiguang ahora es Lightferry, con firma Apple Developer ID y notarización de Apple.
 - Enlace con proyectos de edición: tras un volcado verificado, el material se envía a Final Cut Pro, DaVinci Resolve, Premiere Pro o CapCut, o se genera el proyecto automáticamente.
@@ -238,7 +238,7 @@ v1.0.1 es una versión de correcciones: los ajustes y preajustes sobreviven a un
 - Verificación de tarjetas más estricta: relectura completa sin caché o verificación durante la copia, un veredicto claro al terminar sobre si se puede formatear y manifiestos ASC MHL.
 - Avisos por correo al finalizar y portal web de licencias: recibe un correo que indica si la tarjeta se puede formatear y gestiona o recupera tus licencias en la web.
 
-[Leer notas de versión completas](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1) · [Todas las versiones](./VERSIONS.md)
+[Leer notas de versión completas](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) · [Todas las versiones](./VERSIONS.md)
 
 <details>
 <summary>Discos de almacenamiento y carpetas de red</summary>

@@ -13,14 +13,14 @@
 
 <p align="center">
   <a href="https://github.com/Sorasukiawa/lightferry/releases/latest"><img alt="最新版" src="https://img.shields.io/github/v/release/Sorasukiawa/lightferry?style=flat-square&label=%E6%9C%80%E6%96%B0%E7%89%88&labelColor=0B1A24&color=E2AC4A"></a>
-  <img alt="macOS 13 以降 · Apple Silicon" src="https://img.shields.io/badge/macOS%2013%2B-Apple%20Silicon-143240?style=flat-square&logo=apple&logoColor=white&labelColor=0B1A24">
+  <img alt="macOS 13.1 以降 · Apple Silicon" src="https://img.shields.io/badge/macOS%2013.1%2B-Apple%20Silicon-143240?style=flat-square&logo=apple&logoColor=white&labelColor=0B1A24">
   <img alt="無料トライアル · 買い切り" src="https://img.shields.io/badge/%E7%84%A1%E6%96%99%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%AB-%E8%B2%B7%E3%81%84%E5%88%87%E3%82%8A-143240?style=flat-square&labelColor=0B1A24">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.0.1/Lightferry_1.0.1_aarch64.dmg"><strong>v1.0.1 をダウンロード · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.0/Lightferry_1.1.0_aarch64.dmg"><strong>v1.1.0 をダウンロード · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ja/guides/">使い方</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1">更新内容</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0">更新内容</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ja/pricing/">購入</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">すべてのバージョン</a>
 </p>
@@ -156,7 +156,7 @@ XXH64 は内容の差を調べるもので、暗号学的な署名ではあり�
 3. 設定で作業用とバックアップのディスクを選び、プロジェクトを作り、カードを挿せば始められます。大切な素材は元カードと別の信頼できるバックアップを残し、コピー確認後にカードを初期化してください。
 
 - **チップ**：Apple Silicon（M シリーズ）
-- **システム**：macOS 13 以降
+- **システム**：macOS 13.1 以降
 - **ストレージ**：作業用・バックアップ・アーカイブ先には APFS を推奨。安全機能の確認を通った ExFAT は保存先に使え、ExFAT のカメラカードは読み取り専用の元データとして使えます
 
 カード取り込み、ファイルコピー、アーカイブの実行中は更新をインストールできません。
@@ -228,9 +228,9 @@ XXH64 は内容の差を調べるもので、暗号学的な署名ではあり�
 
 </details>
 
-## 最新版 · v1.0.1
+## 最新版 · v1.1.0
 
-v1.0.1 は修正版です。設定とプリセットがファイルの破損で失われなくなり、取り込み済みのカードを差し直すとすぐに再確認でき、各言語の画面と書き出したレポートに簡体字中国語が混ざらなくなりました。1.0 の主な内容：
+v1.1.0 では、カードをフォーマットできるかどうかが通知・サイドバー・タスク・プロジェクトのどこでも分かるようになり、プロジェクトに「要対応」フィルタを追加しました。読み戻しがより速くなり、バックグラウンドでも速度が落ちず、ProMotion の 120Hz 表示に対応しました。動作環境は macOS 13.1 以降になりました。1.0 の主な内容：
 
 - 拾光は光渡になり、Apple Developer ID による署名と公証に対応しました。
 - 編集プロジェクト連携：取り込みの検証後、Final Cut Pro・DaVinci Resolve・Premiere Pro・CapCut へ自動で送るか、プロジェクトを生成します。
@@ -238,7 +238,7 @@ v1.0.1 は修正版です。設定とプリセットがファイルの破損で�
 - より厳密なカード検証：キャッシュを通さない完全読み戻しやコピー中の検証を選べ、完了画面で初期化してよいかをはっきり示し、ASC MHL も書き出せます。
 - 完了メール通知と Web でのライセンス管理：カードを初期化してよいかをメールで知らせ、ライセンスの管理や再発行はサイトで行えます。
 
-[詳しいリリースノート](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1) · [すべてのバージョン](./VERSIONS.md)
+[詳しいリリースノート](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) · [すべてのバージョン](./VERSIONS.md)
 
 <details>
 <summary>保存先とネットワークフォルダー</summary>

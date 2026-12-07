@@ -13,14 +13,14 @@
 
 <p align="center">
   <a href="https://github.com/Sorasukiawa/lightferry/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/Sorasukiawa/lightferry?style=flat-square&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&labelColor=0B1A24&color=E2AC4A"></a>
-  <img alt="macOS 13 及以上 · Apple Silicon" src="https://img.shields.io/badge/macOS%2013%2B-Apple%20Silicon-143240?style=flat-square&logo=apple&logoColor=white&labelColor=0B1A24">
+  <img alt="macOS 13.1 及以上 · Apple Silicon" src="https://img.shields.io/badge/macOS%2013.1%2B-Apple%20Silicon-143240?style=flat-square&logo=apple&logoColor=white&labelColor=0B1A24">
   <img alt="免费试用 · 永久买断" src="https://img.shields.io/badge/%E5%85%8D%E8%B4%B9%E8%AF%95%E7%94%A8-%E6%B0%B8%E4%B9%85%E4%B9%B0%E6%96%AD-143240?style=flat-square&labelColor=0B1A24">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.0.1/Lightferry_1.0.1_aarch64.dmg"><strong>下载 v1.0.1 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.0/Lightferry_1.1.0_aarch64.dmg"><strong>下载 v1.1.0 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-cn/guides/">使用指南</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1">本次更新</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0">本次更新</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-cn/pricing/">购买</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">全部版本</a>
 </p>
@@ -156,7 +156,7 @@ XXH64 用于检测内容差异，不是加密签名；通过后仍应人工抽�
 3. 在设置里选好工作盘与备份盘，新建项目，插卡即可开始。重要素材请保留原卡及另一份可靠备份，确认副本后再格式化卡片。
 
 - **芯片**：Apple Silicon（M 系列）
-- **系统**：macOS 13 及以上
+- **系统**：macOS 13.1 及以上
 - **存储**：工作盘、备份盘与归档目标推荐 APFS；通过安全能力检查的 ExFAT 可作目标，ExFAT 相机卡可作只读来源
 
 正在运行的拷卡、文件拷贝或归档任务会阻止更新安装。
@@ -228,9 +228,9 @@ XXH64 用于检测内容差异，不是加密签名；通过后仍应人工抽�
 
 </details>
 
-## 当前版本 · v1.0.1
+## 当前版本 · v1.1.0
 
-v1.0.1 是修复版：设置和预设不再因文件损坏而丢失，插回拷过的卡可以直接补做存储卡复核，外语界面和导出报告不再夹着简体中文。1.0 的主要内容：
+v1.1.0 让每张卡能不能格式化处处看得见：通知、侧栏、任务中心和项目里都直接写出结论，项目库新增「需处理」筛选；回读校验更快，切到后台也不降速，并支持 120Hz 高刷屏。最低系统改为 macOS 13.1。1.0 的主要内容：
 
 - 拾光改名光渡，安装包通过 Apple Developer ID 签名与公证。
 - 剪辑工程衔接：拷卡校验通过后自动送入或生成 Final Cut Pro、达芬奇、Premiere Pro、剪映或 CapCut 工程。
@@ -238,7 +238,7 @@ v1.0.1 是修复版：设置和预设不再因文件损坏而丢失，插回拷�
 - 更严格的拷卡校验：可选绕缓存完整回读或边拷边验，完成页直接给出能否格式化的结论，并可导出 ASC MHL 清单。
 - 拷完邮件提醒与网页授权管理：任务结束后发邮件告知卡能不能格式化，可在官网管理与找回授权。
 
-[阅读完整发布说明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1) · [浏览所有版本](./VERSIONS.md)
+[阅读完整发布说明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) · [浏览所有版本](./VERSIONS.md)
 
 <details>
 <summary>存储盘与网络目录</summary>

@@ -13,14 +13,14 @@
 
 <p align="center">
   <a href="https://github.com/Sorasukiawa/lightferry/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Sorasukiawa/lightferry?style=flat-square&label=release&labelColor=0B1A24&color=E2AC4A"></a>
-  <img alt="macOS 13 or later · Apple Silicon" src="https://img.shields.io/badge/macOS%2013%2B-Apple%20Silicon-143240?style=flat-square&logo=apple&logoColor=white&labelColor=0B1A24">
+  <img alt="macOS 13.1 or later · Apple Silicon" src="https://img.shields.io/badge/macOS%2013.1%2B-Apple%20Silicon-143240?style=flat-square&logo=apple&logoColor=white&labelColor=0B1A24">
   <img alt="Free trial · one-time purchase" src="https://img.shields.io/badge/free%20trial-one--time%20purchase-143240?style=flat-square&labelColor=0B1A24">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.0.1/Lightferry_1.0.1_aarch64.dmg"><strong>Download v1.0.1 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.0/Lightferry_1.1.0_aarch64.dmg"><strong>Download v1.1.0 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/guides/?lang=en">User guides</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1">What's new</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0">What's new</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/pricing/?lang=en">Buy</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">All versions</a>
 </p>
@@ -156,7 +156,7 @@ XXH64 detects content differences; it is not a cryptographic signature. Spot-che
 3. Set your working and backup disks in Settings, create a project, and insert a card. Keep the original card and another reliable backup for important media; format the card only after checking the copies.
 
 - **Chip**: Apple Silicon (M series)
-- **System**: macOS 13 or later
+- **System**: macOS 13.1 or later
 - **Storage**: APFS is recommended for working, backup, and archive destinations. ExFAT can be a destination once it passes the safety check, and ExFAT camera cards work as read-only sources
 
 Active ingest, file-copy, or archive tasks block installation of an update.
@@ -228,9 +228,9 @@ Only Apple silicon Macs are supported. Lightferry is a one-time purchase: projec
 
 </details>
 
-## Current release · v1.0.1
+## Current release · v1.1.0
 
-v1.0.1 is a bug-fix release: settings and presets survive a damaged file, a card you have already offloaded can be re-read as soon as you reinsert it, and localized screens and exported reports no longer show Simplified Chinese. Highlights of 1.0:
+v1.1.0 shows whether each card is safe to format everywhere: notifications, the sidebar, Tasks, and your projects state the verdict, and Projects gains a Needs Attention filter. Read-back verification is faster and keeps full speed in the background, and the app runs at 120 Hz on ProMotion displays. Lightferry now requires macOS 13.1. Highlights of 1.0:
 
 - Shiguang is now Lightferry, signed with Apple Developer ID and notarized.
 - NLE project handoff: after a verified ingest, footage goes straight to Final Cut Pro, DaVinci Resolve, Premiere Pro, or CapCut, or a project file is generated.
@@ -238,7 +238,7 @@ v1.0.1 is a bug-fix release: settings and presets survive a damaged file, a card
 - Stricter card verification: full cache-bypass read-back or verify-while-copying, a plain "Safe to format" verdict on the completion screen, and ASC MHL manifests.
 - Completion email alerts and a web license portal: get an email saying whether a card is safe to format, and manage or recover licenses on the website.
 
-[Full release notes](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1) · [All versions](./VERSIONS.md)
+[Full release notes](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) · [All versions](./VERSIONS.md)
 
 <details>
 <summary>Storage and network folders</summary>

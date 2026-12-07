@@ -6,6 +6,7 @@
 
 | 版本 / Version | 日期 | 简体中文 | 繁體中文 | English | 日本語 | 한국어 | Español |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [v1.1.0](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) | 2026-12-07 | 格式化结论处处可见与校验提速 | 格式化結論處處可見與驗證提速 | Format verdicts everywhere & faster verification | フォーマット可否の表示と検証の高速化 | 포맷 가능 여부 표시와 검증 가속 | Veredicto de formateo visible y verificación más rápida |
 | [v1.0.1](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1) | 2026-11-24 | 修复版：设置保护与多语言 | 修正版：設定保護與多語言 | Fixes: settings safety & localization | 修正版：設定の保護と多言語対応 | 수정 버전: 설정 보호와 다국어 | Correcciones: ajustes y traducciones |
 | [v1.0.0](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.0) | 2026-11-22 | 光渡正式版 | 光渡正式版 | Lightferry 1.0 | 光渡 正式版 | Lightferry 정식 버전 | Lightferry 1.0 |
 | [v0.2.2](https://github.com/Sorasukiawa/lightferry/releases/tag/v0.2.2) | 2026-10-01 | 报告与完成通知改进 | 報告與完成通知改善 | Reports & completion notifications | レポートと完了通知の改善 | 리포트와 완료 알림 개선 | Informes y avisos de finalización |

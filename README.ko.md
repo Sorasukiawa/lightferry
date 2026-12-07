@@ -13,14 +13,14 @@
 
 <p align="center">
   <a href="https://github.com/Sorasukiawa/lightferry/releases/latest"><img alt="최신 버전" src="https://img.shields.io/github/v/release/Sorasukiawa/lightferry?style=flat-square&label=%EC%B5%9C%EC%8B%A0%20%EB%B2%84%EC%A0%84&labelColor=0B1A24&color=E2AC4A"></a>
-  <img alt="macOS 13 이상 · Apple Silicon" src="https://img.shields.io/badge/macOS%2013%2B-Apple%20Silicon-143240?style=flat-square&logo=apple&logoColor=white&labelColor=0B1A24">
+  <img alt="macOS 13.1 이상 · Apple Silicon" src="https://img.shields.io/badge/macOS%2013.1%2B-Apple%20Silicon-143240?style=flat-square&logo=apple&logoColor=white&labelColor=0B1A24">
   <img alt="무료 체험 · 영구 라이선스" src="https://img.shields.io/badge/%EB%AC%B4%EB%A3%8C%20%EC%B2%B4%ED%97%98-%EC%98%81%EA%B5%AC%20%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-143240?style=flat-square&labelColor=0B1A24">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.0.1/Lightferry_1.0.1_aarch64.dmg"><strong>v1.0.1 다운로드 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.0/Lightferry_1.1.0_aarch64.dmg"><strong>v1.1.0 다운로드 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ko/guides/">사용 가이드</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1">업데이트 내용</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0">업데이트 내용</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ko/pricing/">구매</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">전체 버전</a>
 </p>
@@ -156,7 +156,7 @@ XXH64는 내용 차이를 감지하는 체크섬이며 암호화 서명이 아�
 3. 설정에서 작업 드라이브와 백업 드라이브를 지정하고 새 프로젝트를 만든 뒤 카드를 꽂으면 바로 시작할 수 있습니다. 중요한 촬영본은 원본 카드와 별도의 안전한 백업을 유지하고, 사본을 확인한 뒤에 카드를 포맷하세요.
 
 - **칩**: Apple Silicon(M 시리즈)
-- **운영체제**: macOS 13 이상
+- **운영체제**: macOS 13.1 이상
 - **저장 장치**: 작업 드라이브, 백업 드라이브, 아카이브 대상은 APFS를 권장합니다. 안전 기능 점검을 통과한 ExFAT은 대상으로 사용할 수 있으며, ExFAT 카메라 카드는 읽기 전용 원본으로 사용할 수 있습니다.
 
 카드 복사, 파일 복사 또는 아카이브 작업이 실행 중일 때는 업데이트 설치가 차단됩니다.
@@ -228,9 +228,9 @@ Shiguang 0.2.x에서 Lightferry 1.0으로 업데이트하면 유료 라이선스
 
 </details>
 
-## 현재 버전 · v1.0.1
+## 현재 버전 · v1.1.0
 
-v1.0.1은 수정 버전입니다. 설정과 프리셋이 파일 손상으로 사라지지 않고, 이미 복사한 카드를 다시 꽂으면 바로 원본 카드를 재확인할 수 있으며, 각 언어 화면과 내보낸 리포트에 간체 중국어가 섞이지 않습니다. 1.0의 주요 내용:
+v1.1.0에서는 카드를 포맷해도 되는지 알림, 사이드바, 작업, 프로젝트 어디서나 바로 보이고, 프로젝트에 '처리 필요' 필터가 추가되었습니다. 재읽기 검증이 더 빨라지고 백그라운드에서도 속도가 떨어지지 않으며, ProMotion 120Hz 화면을 지원합니다. 최소 사양이 macOS 13.1로 바뀌었습니다. 1.0의 주요 내용:
 
 - Shiguang이 Lightferry로 이름을 바꾸고 Apple Developer ID 서명과 공증을 완료했습니다.
 - 편집 프로젝트 연동: 카드 복사 검증을 통과하면 Final Cut Pro, DaVinci Resolve, Premiere Pro, CapCut으로 자동 전송하거나 프로젝트를 생성합니다.
@@ -238,7 +238,7 @@ v1.0.1은 수정 버전입니다. 설정과 프리셋이 파일 손상으로 사
 - 한층 강화된 카드 검증: 캐시를 거치지 않는 전체 재읽기나 복사 중 검증을 선택할 수 있고, 완료 화면에서 포맷 가능 여부를 바로 알려 주며 ASC MHL도 내보낼 수 있습니다.
 - 완료 이메일 알림과 웹 라이선스 관리: 카드를 포맷해도 되는지 이메일로 알려 주고, 웹사이트에서 라이선스를 관리하거나 복구할 수 있습니다.
 
-[전체 릴리스 노트 읽기](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1) · [전체 버전 보기](./VERSIONS.md)
+[전체 릴리스 노트 읽기](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) · [전체 버전 보기](./VERSIONS.md)
 
 <details>
 <summary>저장 드라이브 및 네트워크 폴더 안내</summary>
