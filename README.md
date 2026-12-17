@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.0/Lightferry_1.1.0_aarch64.dmg"><strong>下载 v1.1.0 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.1/Lightferry_1.1.1_aarch64.dmg"><strong>下载 v1.1.1 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-cn/guides/">使用指南</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0">本次更新</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1">本次更新</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-cn/pricing/">购买</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">全部版本</a>
 </p>
@@ -168,8 +168,7 @@ XXH64 用于检测内容差异，不是加密签名；通过后仍应人工抽�
 | 方案 | 价格 | 包含 |
 | --- | --- | --- |
 | 免费版 | $0 | 项目、历史记录、报告与预设始终可用；拷卡与拷贝、归档等每类任务各可免费使用 3 次，不限天数 |
-| 永久版 | $59，首发期 $49 | 2 台 Mac 同时使用，永久使用；当前大版本永久免费更新，购买后一年内发布的新大版本也免费 |
-| 大版本升级 | $29 / 次 | 升级到之后的新大版本，覆盖订单内所有 Mac，跳版本同价，不自动扣费 |
+| 永久版 | $59，首发期 $49 | 2 台 Mac 同时使用，一次买断，持续免费更新，没有订阅 |
 | 30 天短期卡 | $10 / 台 | 在 App 内购买，不自动续费 |
 | 增购名额 | $19 / 台 | 为永久版订单增加 Mac（每份授权含自带 2 台最多共 4 台） |
 
@@ -228,9 +227,9 @@ XXH64 用于检测内容差异，不是加密签名；通过后仍应人工抽�
 
 </details>
 
-## 当前版本 · v1.1.0
+## 当前版本 · v1.1.1
 
-v1.1.0 让每张卡能不能格式化处处看得见：通知、侧栏、任务中心和项目里都直接写出结论，项目库新增「需处理」筛选；回读校验更快，切到后台也不降速，并支持 120Hz 高刷屏。最低系统改为 macOS 13.1。1.0 的主要内容：
+v1.1.1 大幅提升大量小文件拷卡速度（本地 APFS/HFS+ 约快 6–9 倍），带来全新首次启动欢迎开场与更顺滑的进度条，加固历史校验与清卡判定、支持 SOCKS5 代理并升级桌面内核。1.0 的主要内容：
 
 - 拾光改名光渡，安装包通过 Apple Developer ID 签名与公证。
 - 剪辑工程衔接：拷卡校验通过后自动送入或生成 Final Cut Pro、达芬奇、Premiere Pro、剪映或 CapCut 工程。
@@ -238,7 +237,7 @@ v1.1.0 让每张卡能不能格式化处处看得见：通知、侧栏、任务�
 - 更严格的拷卡校验：可选绕缓存完整回读或边拷边验，完成页直接给出能否格式化的结论，并可导出 ASC MHL 清单。
 - 拷完邮件提醒与网页授权管理：任务结束后发邮件告知卡能不能格式化，可在官网管理与找回授权。
 
-[阅读完整发布说明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) · [浏览所有版本](./VERSIONS.md)
+[阅读完整发布说明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1) · [浏览所有版本](./VERSIONS.md)
 
 <details>
 <summary>存储盘与网络目录</summary>

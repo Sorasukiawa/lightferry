@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.0/Lightferry_1.1.0_aarch64.dmg"><strong>下載 v1.1.0 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.1/Lightferry_1.1.1_aarch64.dmg"><strong>下載 v1.1.1 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-tw/guides/">使用指南</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0">本次更新</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1">本次更新</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-tw/pricing/">購買</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">全部版本</a>
 </p>
@@ -168,8 +168,7 @@ XXH64 是內容差異檢查，不是加密簽名；通過後仍應人工抽查�
 | 方案 | 價格 | 包含 |
 | --- | --- | --- |
 | 免費版 | $0 | 專案、歷史紀錄、報告與預設始終可用；拷卡與拷貝、封存等每類工作各可免費使用 3 次，不限天數 |
-| 永久版 | $59，首發期 $49 | 2 台 Mac 同時使用，永久使用；目前大版本永久免費更新，購買後一年內發布的新大版本也免費 |
-| 大版本升級 | $29 / 次 | 升級到之後的新大版本，涵蓋訂單內所有 Mac，跳版本同價，不自動扣款 |
+| 永久版 | $59，首發期 $49 | 2 台 Mac 同時使用，一次買斷，持續免費更新，沒有訂閱 |
 | 30 天短期卡 | $10 / 台 | 在 App 內購買，不自動續費 |
 | 增購名額 | $19 / 台 | 為永久版訂單增加 Mac（每份授權含原有 2 台最多共 4 台） |
 
@@ -228,9 +227,9 @@ XXH64 是內容差異檢查，不是加密簽名；通過後仍應人工抽查�
 
 </details>
 
-## 目前版本 · v1.1.0
+## 目前版本 · v1.1.1
 
-v1.1.0 讓每張卡能不能格式化處處看得見：通知、側欄、任務中心和專案裡都直接寫出結論，專案庫新增「需處理」篩選；回讀驗證更快，切到背景也不降速，並支援 120Hz 高更新率螢幕。最低系統改為 macOS 13.1。1.0 的主要內容：
+v1.1.1 大幅提升大量小檔拷卡速度（本機 APFS/HFS+ 約快 6–9 倍），帶來全新首次啟動歡迎開場與更順滑的進度條，強化歷史校驗與清卡判定、支援 SOCKS5 代理並升級桌面核心。1.0 的主要內容：
 
 - 拾光更名為光渡，安裝包通過 Apple Developer ID 簽名與公證。
 - 剪輯專案銜接：拷卡驗證通過後自動送入或產生 Final Cut Pro、DaVinci Resolve、Premiere Pro 或 CapCut 專案。
@@ -238,7 +237,7 @@ v1.1.0 讓每張卡能不能格式化處處看得見：通知、側欄、任務�
 - 更嚴格的拷卡驗證：可選略過快取完整回讀或邊拷邊驗，完成頁直接給出能否格式化的結論，並可匯出 ASC MHL 清單。
 - 拷完郵件通知與網頁授權管理：工作結束後寄信告知記憶卡能不能格式化，可在官網管理與找回授權。
 
-[完整版本說明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) · [所有版本](./VERSIONS.md)
+[完整版本說明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1) · [所有版本](./VERSIONS.md)
 
 <details>
 <summary>儲存裝置與網路資料夾</summary>

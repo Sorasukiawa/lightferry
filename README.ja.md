@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.0/Lightferry_1.1.0_aarch64.dmg"><strong>v1.1.0 をダウンロード · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.1/Lightferry_1.1.1_aarch64.dmg"><strong>v1.1.1 をダウンロード · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ja/guides/">使い方</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0">更新内容</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1">更新内容</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ja/pricing/">購入</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">すべてのバージョン</a>
 </p>
@@ -168,8 +168,7 @@ XXH64 は内容の差を調べるもので、暗号学的な署名ではあり�
 | プラン | 価格 | 内容 |
 | --- | --- | --- |
 | 無料版 | $0 | プロジェクト、履歴、レポート、プリセットはいつでも利用可能。取り込みとコピー、アーカイブなど各作業を 3 回まで無料で使えます（期限なし） |
-| 永久ライセンス | $59（発売記念期間 $49） | Mac 2 台で同時に利用でき、買い切り。今のメジャーバージョンはずっと無料で更新、購入から 1 年以内の新メジャーも無料 |
-| メジャーアップグレード | $29 / 回 | 以降の新しいメジャーバージョンへ。注文内のすべての Mac が対象、いくつ飛ばしても同じ価格、自動課金なし |
+| 永久ライセンス | $59（発売記念期間 $49） | Mac 2 台で同時利用、買い切り、継続無料アップデート、サブスクリプションなし |
 | 30 日パス | $10 / Mac 1 台 | アプリ内で購入、自動更新なし |
 | 台数追加 | $19 / 台 | 永久ライセンスの注文に Mac を追加（1 ライセンスに付属の 2 台を含めて合計 4 台まで） |
 
@@ -228,9 +227,9 @@ XXH64 は内容の差を調べるもので、暗号学的な署名ではあり�
 
 </details>
 
-## 最新版 · v1.1.0
+## 最新版 · v1.1.1
 
-v1.1.0 では、カードをフォーマットできるかどうかが通知・サイドバー・タスク・プロジェクトのどこでも分かるようになり、プロジェクトに「要対応」フィルタを追加しました。読み戻しがより速くなり、バックグラウンドでも速度が落ちず、ProMotion の 120Hz 表示に対応しました。動作環境は macOS 13.1 以降になりました。1.0 の主な内容：
+v1.1.1 ではローカル APFS/HFS+ での大量の小ファイル取り込みを約 6〜9 倍高速化し、初回起動ウェルカム演出と滑らかなプログレスバーを追加しました。さらに履歴検証・初期化可否判定の強化、SOCKS5 プロキシ対応、デスクトップ基盤の更新を行っています。1.0 の主な内容：
 
 - 拾光は光渡になり、Apple Developer ID による署名と公証に対応しました。
 - 編集プロジェクト連携：取り込みの検証後、Final Cut Pro・DaVinci Resolve・Premiere Pro・CapCut へ自動で送るか、プロジェクトを生成します。
@@ -238,7 +237,7 @@ v1.1.0 では、カードをフォーマットできるかどうかが通知・�
 - より厳密なカード検証：キャッシュを通さない完全読み戻しやコピー中の検証を選べ、完了画面で初期化してよいかをはっきり示し、ASC MHL も書き出せます。
 - 完了メール通知と Web でのライセンス管理：カードを初期化してよいかをメールで知らせ、ライセンスの管理や再発行はサイトで行えます。
 
-[詳しいリリースノート](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) · [すべてのバージョン](./VERSIONS.md)
+[詳しいリリースノート](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1) · [すべてのバージョン](./VERSIONS.md)
 
 <details>
 <summary>保存先とネットワークフォルダー</summary>

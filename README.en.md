@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.0/Lightferry_1.1.0_aarch64.dmg"><strong>Download v1.1.0 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.1/Lightferry_1.1.1_aarch64.dmg"><strong>Download v1.1.1 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/guides/?lang=en">User guides</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0">What's new</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1">What's new</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/pricing/?lang=en">Buy</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">All versions</a>
 </p>
@@ -168,8 +168,7 @@ Lightferry is a one-time purchase with no subscription. Project organization and
 | Plan | Price | Includes |
 | --- | --- | --- |
 | Free | $0 | Projects, history, reports, and presets always available; 3 free uses of each task type, such as card offload and copy, or archiving, with no time limit |
-| Perpetual | $59, $49 during the launch period | 2 Macs at once, perpetual use, free updates for your major version plus any new major version released within a year |
-| Major upgrade | $29 each | Upgrade to a later major version for every Mac on the order; same price however many you skip; never automatic |
+| Perpetual | $59, $49 during the launch period | 2 Macs at once, one-time purchase, free updates, no subscription |
 | 30-day pass | $10 / Mac | Bought in the app; does not renew automatically |
 | Extra Mac seat | $19 / Mac | Adds Macs to a perpetual order (each license includes 2 Macs, up to 4 in total) |
 
@@ -228,9 +227,9 @@ Only Apple silicon Macs are supported. Lightferry is a one-time purchase: projec
 
 </details>
 
-## Current release · v1.1.0
+## Current release · v1.1.1
 
-v1.1.0 shows whether each card is safe to format everywhere: notifications, the sidebar, Tasks, and your projects state the verdict, and Projects gains a Needs Attention filter. Read-back verification is faster and keeps full speed in the background, and the app runs at 120 Hz on ProMotion displays. Lightferry now requires macOS 13.1. Highlights of 1.0:
+v1.1.1 speeds up large batches of small files by roughly 6–9x on local APFS/HFS+ drives, adds a new first-launch welcome intro and smoother progress bars, strengthens verification and format-safety checks, adds SOCKS5 proxy support, and updates the desktop runtime. Highlights of 1.0:
 
 - Shiguang is now Lightferry, signed with Apple Developer ID and notarized.
 - NLE project handoff: after a verified ingest, footage goes straight to Final Cut Pro, DaVinci Resolve, Premiere Pro, or CapCut, or a project file is generated.
@@ -238,7 +237,7 @@ v1.1.0 shows whether each card is safe to format everywhere: notifications, the 
 - Stricter card verification: full cache-bypass read-back or verify-while-copying, a plain "Safe to format" verdict on the completion screen, and ASC MHL manifests.
 - Completion email alerts and a web license portal: get an email saying whether a card is safe to format, and manage or recover licenses on the website.
 
-[Full release notes](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) · [All versions](./VERSIONS.md)
+[Full release notes](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1) · [All versions](./VERSIONS.md)
 
 <details>
 <summary>Storage and network folders</summary>

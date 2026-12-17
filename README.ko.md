@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.0/Lightferry_1.1.0_aarch64.dmg"><strong>v1.1.0 다운로드 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.1/Lightferry_1.1.1_aarch64.dmg"><strong>v1.1.1 다운로드 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ko/guides/">사용 가이드</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0">업데이트 내용</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1">업데이트 내용</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ko/pricing/">구매</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">전체 버전</a>
 </p>
@@ -168,8 +168,7 @@ Lightferry는 구독 없는 일회성 구매 방식입니다. 프로젝트 관�
 | 플랜 | 가격 | 포함 내용 |
 | --- | --- | --- |
 | 무료 버전 | $0 | 프로젝트, 작업 기록, 리포트, 프리셋은 언제나 사용 가능 · 카드 복사 및 파일 복사, 아카이브 등 작업 유형별 3회 무료(기한 제한 없음) |
-| 영구 라이선스 | $59(출시 기념 기간 $49) | Mac 2대 동시 사용, 영구 사용 · 현재 메이저 버전 무료 업데이트 및 구매 후 1년 이내 출시되는 새 메이저 버전 무료 |
-| 메이저 업그레이드 | $29 / 회 | 이후 새 메이저 버전으로 업그레이드 · 주문에 포함된 모든 Mac 적용 · 중간 버전을 건너뛰어도 동일 가격 · 자동 결제 없음 |
+| 영구 라이선스 | $59(출시 기념 기간 $49) | Mac 2대 동시 사용, 1회 결제, 지속적인 무료 업데이트, 구독 없음 |
 | 30일 패스 | $10 / Mac 1대 | 앱 내 구매 · 자동 갱신 없음 |
 | 추가 Mac 슬롯 | $19 / 대 | 영구 라이선스 주문에 Mac 추가(라이선스당 기본 2대 포함 최대 4대) |
 
@@ -228,9 +227,9 @@ Shiguang 0.2.x에서 Lightferry 1.0으로 업데이트하면 유료 라이선스
 
 </details>
 
-## 현재 버전 · v1.1.0
+## 현재 버전 · v1.1.1
 
-v1.1.0에서는 카드를 포맷해도 되는지 알림, 사이드바, 작업, 프로젝트 어디서나 바로 보이고, 프로젝트에 '처리 필요' 필터가 추가되었습니다. 재읽기 검증이 더 빨라지고 백그라운드에서도 속도가 떨어지지 않으며, ProMotion 120Hz 화면을 지원합니다. 최소 사양이 macOS 13.1로 바뀌었습니다. 1.0의 주요 내용:
+v1.1.1에서는 로컬 APFS/HFS+ 드라이브에서 대량의 소용량 파일 복사 속도가 약 6~9배 빨라졌으며, 새로운 첫 실행 환영 애니메이션과 부드러운 진행 표시줄을 추가했습니다. 이력 검증·포맷 안전 판정 강화, SOCKS5 프록시 지원 및 데스크톱 런타임 업데이트도 포함됩니다. 1.0의 주요 내용:
 
 - Shiguang이 Lightferry로 이름을 바꾸고 Apple Developer ID 서명과 공증을 완료했습니다.
 - 편집 프로젝트 연동: 카드 복사 검증을 통과하면 Final Cut Pro, DaVinci Resolve, Premiere Pro, CapCut으로 자동 전송하거나 프로젝트를 생성합니다.
@@ -238,7 +237,7 @@ v1.1.0에서는 카드를 포맷해도 되는지 알림, 사이드바, 작업, �
 - 한층 강화된 카드 검증: 캐시를 거치지 않는 전체 재읽기나 복사 중 검증을 선택할 수 있고, 완료 화면에서 포맷 가능 여부를 바로 알려 주며 ASC MHL도 내보낼 수 있습니다.
 - 완료 이메일 알림과 웹 라이선스 관리: 카드를 포맷해도 되는지 이메일로 알려 주고, 웹사이트에서 라이선스를 관리하거나 복구할 수 있습니다.
 
-[전체 릴리스 노트 읽기](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) · [전체 버전 보기](./VERSIONS.md)
+[전체 릴리스 노트 읽기](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1) · [전체 버전 보기](./VERSIONS.md)
 
 <details>
 <summary>저장 드라이브 및 네트워크 폴더 안내</summary>
