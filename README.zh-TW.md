@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.1/Lightferry_1.1.1_aarch64.dmg"><strong>下載 v1.1.1 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.2/Lightferry_1.1.2_aarch64.dmg"><strong>下載 v1.1.2 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-tw/guides/">使用指南</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1">本次更新</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2">本次更新</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-tw/pricing/">購買</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">全部版本</a>
 </p>
@@ -227,9 +227,9 @@ XXH64 是內容差異檢查，不是加密簽名；通過後仍應人工抽查�
 
 </details>
 
-## 目前版本 · v1.1.1
+## 目前版本 · v1.1.2
 
-v1.1.1 大幅提升大量小檔拷卡速度（本機 APFS/HFS+ 約快 6–9 倍），帶來全新首次啟動歡迎開場與更順滑的進度條，強化歷史校驗與清卡判定、支援 SOCKS5 代理並升級桌面核心。1.0 的主要內容：
+v1.1.2 最佳化首次啟動歡迎動畫的節奏與由糊變清過渡，改進副本恢復失敗時的具體原因提示，修復部分縮放下的字標與進度環裁切及彈窗期間快捷鍵誤觸發，並強化外接慢碟、資料庫回退與中途取消邊界保護。1.0 的主要內容：
 
 - 拾光更名為光渡，安裝包通過 Apple Developer ID 簽名與公證。
 - 剪輯專案銜接：拷卡驗證通過後自動送入或產生 Final Cut Pro、DaVinci Resolve、Premiere Pro 或 CapCut 專案。
@@ -237,7 +237,7 @@ v1.1.1 大幅提升大量小檔拷卡速度（本機 APFS/HFS+ 約快 6–9 倍�
 - 更嚴格的拷卡驗證：可選略過快取完整回讀或邊拷邊驗，完成頁直接給出能否格式化的結論，並可匯出 ASC MHL 清單。
 - 拷完郵件通知與網頁授權管理：工作結束後寄信告知記憶卡能不能格式化，可在官網管理與找回授權。
 
-[完整版本說明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1) · [所有版本](./VERSIONS.md)
+[完整版本說明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2) · [所有版本](./VERSIONS.md)
 
 <details>
 <summary>儲存裝置與網路資料夾</summary>

@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.1/Lightferry_1.1.1_aarch64.dmg"><strong>Download v1.1.1 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.2/Lightferry_1.1.2_aarch64.dmg"><strong>Download v1.1.2 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/guides/?lang=en">User guides</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1">What's new</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2">What's new</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/pricing/?lang=en">Buy</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">All versions</a>
 </p>
@@ -227,9 +227,9 @@ Only Apple silicon Macs are supported. Lightferry is a one-time purchase: projec
 
 </details>
 
-## Current release · v1.1.1
+## Current release · v1.1.2
 
-v1.1.1 speeds up large batches of small files by roughly 6–9x on local APFS/HFS+ drives, adds a new first-launch welcome intro and smoother progress bars, strengthens verification and format-safety checks, adds SOCKS5 proxy support, and updates the desktop runtime. Highlights of 1.0:
+v1.1.2 refines the first-launch welcome animation pacing and optical focus reveal, shows specific failure reasons when copy repair fails, fixes wordmark/progress-ring clipping and stray shortcuts while dialogs are open, and strengthens slow-drive, library rollback, and cancellation safeguards. Highlights of 1.0:
 
 - Shiguang is now Lightferry, signed with Apple Developer ID and notarized.
 - NLE project handoff: after a verified ingest, footage goes straight to Final Cut Pro, DaVinci Resolve, Premiere Pro, or CapCut, or a project file is generated.
@@ -237,7 +237,7 @@ v1.1.1 speeds up large batches of small files by roughly 6–9x on local APFS/HF
 - Stricter card verification: full cache-bypass read-back or verify-while-copying, a plain "Safe to format" verdict on the completion screen, and ASC MHL manifests.
 - Completion email alerts and a web license portal: get an email saying whether a card is safe to format, and manage or recover licenses on the website.
 
-[Full release notes](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1) · [All versions](./VERSIONS.md)
+[Full release notes](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2) · [All versions](./VERSIONS.md)
 
 <details>
 <summary>Storage and network folders</summary>

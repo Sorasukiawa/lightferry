@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.1/Lightferry_1.1.1_aarch64.dmg"><strong>Descargar v1.1.1 · Mac con chip de Apple</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.2/Lightferry_1.1.2_aarch64.dmg"><strong>Descargar v1.1.2 · Mac con chip de Apple</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/es/guides/">Guías de uso</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1">Novedades</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2">Novedades</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/es/pricing/">Comprar</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">Todas las versiones</a>
 </p>
@@ -227,9 +227,9 @@ Actualmente solo es compatible con Mac con chip de Apple. Lightferry es un pago 
 
 </details>
 
-## Versión actual · v1.1.1
+## Versión actual · v1.1.2
 
-v1.1.1 acelera entre 6 y 9 veces el volcado de miles de archivos pequeños en discos APFS/HFS+ locales, estrena una animación de bienvenida inicial y barras de progreso más fluidas, refuerza la verificación y el criterio de formateo, añade soporte para proxy SOCKS5 y actualiza el motor de escritorio. Lo principal de 1.0:
+v1.1.2 perfecciona el ritmo y el enfoque óptico de la animación de bienvenida inicial, muestra el motivo concreto cuando falla la reparación desde otra copia, corrige recortes en el logotipo y los anillos de progreso y atajos accidentales con diálogos abiertos, y refuerza la protección ante discos lentos, restauraciones de biblioteca y cancelaciones. Lo principal de 1.0:
 
 - Shiguang ahora es Lightferry, con firma Apple Developer ID y notarización de Apple.
 - Enlace con proyectos de edición: tras un volcado verificado, el material se envía a Final Cut Pro, DaVinci Resolve, Premiere Pro o CapCut, o se genera el proyecto automáticamente.
@@ -237,7 +237,7 @@ v1.1.1 acelera entre 6 y 9 veces el volcado de miles de archivos pequeños en di
 - Verificación de tarjetas más estricta: relectura completa sin caché o verificación durante la copia, un veredicto claro al terminar sobre si se puede formatear y manifiestos ASC MHL.
 - Avisos por correo al finalizar y portal web de licencias: recibe un correo que indica si la tarjeta se puede formatear y gestiona o recupera tus licencias en la web.
 
-[Leer notas de versión completas](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1) · [Todas las versiones](./VERSIONS.md)
+[Leer notas de versión completas](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2) · [Todas las versiones](./VERSIONS.md)
 
 <details>
 <summary>Discos de almacenamiento y carpetas de red</summary>

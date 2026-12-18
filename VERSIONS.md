@@ -6,6 +6,7 @@
 
 | 版本 / Version | 日期 | 简体中文 | 繁體中文 | English | 日本語 | 한국어 | Español |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [v1.1.2](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2) | 2026-12-18 | 欢迎动画打磨、副本恢复原因提示与多项边界修复 | 歡迎動畫打磨、副本恢復原因提示與多項邊界修復 | Welcome animation polish, repair failure details & edge-case fixes | ウェルカム演出の磨き上げ・修復失敗理由表示・境界修正 | 환영 애니메이션 다듬기, 복구 실패 원인 표시 및 경계 수정 | Mejoras en la bienvenida, motivo de error al reparar y correcciones |
 | [v1.1.1](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1) | 2026-12-17 | 小文件拷卡大幅提速、全新欢迎开场与校验加固 | 小檔拷卡大幅提速、全新歡迎開場與校驗強化 | Faster small-file offloads, welcome intro & verification hardening | 小ファイル取り込み大幅高速化・ウェルカム演出・検証強化 | 소용량 파일 복사 대폭 가속, 환영 연출 및 검증 강화 | Volcados pequeños más rápidos, bienvenida y verificación reforzada |
 | [v1.1.0](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.0) | 2026-12-07 | 格式化结论处处可见与校验提速 | 格式化結論處處可見與驗證提速 | Format verdicts everywhere & faster verification | フォーマット可否の表示と検証の高速化 | 포맷 가능 여부 표시와 검증 가속 | Veredicto de formateo visible y verificación más rápida |
 | [v1.0.1](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.0.1) | 2026-11-24 | 修复版：设置保护与多语言 | 修正版：設定保護與多語言 | Fixes: settings safety & localization | 修正版：設定の保護と多言語対応 | 수정 버전: 설정 보호와 다국어 | Correcciones: ajustes y traducciones |

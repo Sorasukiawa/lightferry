@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.1/Lightferry_1.1.1_aarch64.dmg"><strong>下载 v1.1.1 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.2/Lightferry_1.1.2_aarch64.dmg"><strong>下载 v1.1.2 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-cn/guides/">使用指南</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1">本次更新</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2">本次更新</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-cn/pricing/">购买</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">全部版本</a>
 </p>
@@ -227,9 +227,9 @@ XXH64 用于检测内容差异，不是加密签名；通过后仍应人工抽�
 
 </details>
 
-## 当前版本 · v1.1.1
+## 当前版本 · v1.1.2
 
-v1.1.1 大幅提升大量小文件拷卡速度（本地 APFS/HFS+ 约快 6–9 倍），带来全新首次启动欢迎开场与更顺滑的进度条，加固历史校验与清卡判定、支持 SOCKS5 代理并升级桌面内核。1.0 的主要内容：
+v1.1.2 优化首次启动欢迎动画的节奏与由糊变清过渡，改进副本恢复失败时的具体原因提示，修复部分缩放下的字标与进度环裁切及弹窗期间快捷键误触发，并加固外置慢盘、资料库回退与中途取消边界保护。1.0 的主要内容：
 
 - 拾光改名光渡，安装包通过 Apple Developer ID 签名与公证。
 - 剪辑工程衔接：拷卡校验通过后自动送入或生成 Final Cut Pro、达芬奇、Premiere Pro、剪映或 CapCut 工程。
@@ -237,7 +237,7 @@ v1.1.1 大幅提升大量小文件拷卡速度（本地 APFS/HFS+ 约快 6–9 �
 - 更严格的拷卡校验：可选绕缓存完整回读或边拷边验，完成页直接给出能否格式化的结论，并可导出 ASC MHL 清单。
 - 拷完邮件提醒与网页授权管理：任务结束后发邮件告知卡能不能格式化，可在官网管理与找回授权。
 
-[阅读完整发布说明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1) · [浏览所有版本](./VERSIONS.md)
+[阅读完整发布说明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2) · [浏览所有版本](./VERSIONS.md)
 
 <details>
 <summary>存储盘与网络目录</summary>
