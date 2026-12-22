@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.2/Lightferry_1.1.2_aarch64.dmg"><strong>v1.1.2 다운로드 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.3/Lightferry_1.1.3_aarch64.dmg"><strong>v1.1.3 다운로드 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ko/guides/">사용 가이드</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2">업데이트 내용</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.3">업데이트 내용</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ko/pricing/">구매</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">전체 버전</a>
 </p>
@@ -227,9 +227,9 @@ Shiguang 0.2.x에서 Lightferry 1.0으로 업데이트하면 유료 라이선스
 
 </details>
 
-## 현재 버전 · v1.1.2
+## 현재 버전 · v1.1.3
 
-v1.1.2에서는 첫 실행 환영 애니메이션의 템포와 초점 전환을 더 자연스럽게 다듬고, 정상 사본 복구 실패 시 구체적인 원인을 표시하도록 개선했습니다. 또한 워드마크·진행 링 잘림과 대화상자 표시 중 단축키 오작동을 수정하고 느린 드라이브·라이브러리 롤백·취소 경계 보호를 강화했습니다. 1.0의 주요 내용:
+v1.1.3에서는 ARRI 및 Apple 카메라 브랜드·메타데이터 인식을 추가해 일반 MXF의 ARRI 오인식을 줄였고, 단일 사본 주의 표시 완화 설정과 파일별 무결성 검증을 보강했습니다. 또한 프로젝트 상세 트랙패드 닫기, 중단 가능한 패널 전환, 포커스 전환과 설정 화면 디테일을 다듬었습니다. 1.0의 주요 내용:
 
 - Shiguang이 Lightferry로 이름을 바꾸고 Apple Developer ID 서명과 공증을 완료했습니다.
 - 편집 프로젝트 연동: 카드 복사 검증을 통과하면 Final Cut Pro, DaVinci Resolve, Premiere Pro, CapCut으로 자동 전송하거나 프로젝트를 생성합니다.
@@ -237,7 +237,7 @@ v1.1.2에서는 첫 실행 환영 애니메이션의 템포와 초점 전환을 
 - 한층 강화된 카드 검증: 캐시를 거치지 않는 전체 재읽기나 복사 중 검증을 선택할 수 있고, 완료 화면에서 포맷 가능 여부를 바로 알려 주며 ASC MHL도 내보낼 수 있습니다.
 - 완료 이메일 알림과 웹 라이선스 관리: 카드를 포맷해도 되는지 이메일로 알려 주고, 웹사이트에서 라이선스를 관리하거나 복구할 수 있습니다.
 
-[전체 릴리스 노트 읽기](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2) · [전체 버전 보기](./VERSIONS.md)
+[전체 릴리스 노트 읽기](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.3) · [전체 버전 보기](./VERSIONS.md)
 
 <details>
 <summary>저장 드라이브 및 네트워크 폴더 안내</summary>
