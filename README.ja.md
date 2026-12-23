@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.3/Lightferry_1.1.3_aarch64.dmg"><strong>v1.1.3 をダウンロード · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.4/Lightferry_1.1.4_aarch64.dmg"><strong>v1.1.4 をダウンロード · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ja/guides/">使い方</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.3">更新内容</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.4">更新内容</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ja/pricing/">購入</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">すべてのバージョン</a>
 </p>
@@ -227,9 +227,9 @@ XXH64 は内容の差を調べるもので、暗号学的な署名ではあり�
 
 </details>
 
-## 最新版 · v1.1.3
+## 最新版 · v1.1.4
 
-v1.1.3 では ARRI および Apple カメラのブランド・メタデータ認識を追加して一般 MXF の誤認識を抑え、設定に単一コピー時の注意表示を抑えるオプションとファイル単位の整合性検証を追加しました。さらにトラックパッドでの詳細閉じ操作、中断可能なパネル遷移、フォーカス引き継ぎ、設定画面の表示も改善しています。1.0 の主な内容：
+v1.1.4 では、プロジェクト詳細を閉じる際に終盤のスプリング着地アニメーションが途中で打ち切られて一覧へ急に切り替わる不具合を修正し、滑らかな減速着地を復元しました。v1.1.3 で導入したトラックパッド慣性スクロール防止、素早い再表示、視差効果を減らす設定への対応もそのまま維持します。1.0 の主な内容：
 
 - 拾光は光渡になり、Apple Developer ID による署名と公証に対応しました。
 - 編集プロジェクト連携：取り込みの検証後、Final Cut Pro・DaVinci Resolve・Premiere Pro・CapCut へ自動で送るか、プロジェクトを生成します。
@@ -237,7 +237,7 @@ v1.1.3 では ARRI および Apple カメラのブランド・メタデータ認
 - より厳密なカード検証：キャッシュを通さない完全読み戻しやコピー中の検証を選べ、完了画面で初期化してよいかをはっきり示し、ASC MHL も書き出せます。
 - 完了メール通知と Web でのライセンス管理：カードを初期化してよいかをメールで知らせ、ライセンスの管理や再発行はサイトで行えます。
 
-[詳しいリリースノート](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.3) · [すべてのバージョン](./VERSIONS.md)
+[詳しいリリースノート](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.4) · [すべてのバージョン](./VERSIONS.md)
 
 <details>
 <summary>保存先とネットワークフォルダー</summary>

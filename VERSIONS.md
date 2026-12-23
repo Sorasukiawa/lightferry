@@ -6,6 +6,7 @@
 
 | 版本 / Version | 日期 | 简体中文 | 繁體中文 | English | 日本語 | 한국어 | Español |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [v1.1.4](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.4) | 2026-12-23 | 修复项目详情页关闭尾段弹簧回落动画提前截断 | 修復專案詳情頁關閉尾段彈簧回落動畫提前截斷 | Fix truncated project sheet closing spring animation | プロジェクト詳細を閉じる終盤スプリング演出の途切れを修正 | 프로젝트 상세 닫기 마무리 스프링 애니메이션 끊김 수정 | Corrige el corte del rebote final al cerrar detalles del proyecto |
 | [v1.1.3](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.3) | 2026-12-22 | ARRI/Apple 识别、单副本保护与开关、触控板与面板动效修复 | ARRI/Apple 識別、單副本保護與開關、觸控板與面板動效修復 | ARRI/Apple recognition, single-copy protection & polish for sheets | ARRI/Apple 認識・単一コピー保護と設定・パネル操作の改善 | ARRI/Apple 인식, 단일 사본 보호·설정 및 패널 인터랙션 개선 | Reconocimiento ARRI/Apple, protección de copia única y mejoras de paneles |
 | [v1.1.2](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.2) | 2026-12-18 | 欢迎动画打磨、副本恢复原因提示与多项边界修复 | 歡迎動畫打磨、副本恢復原因提示與多項邊界修復 | Welcome animation polish, repair failure details & edge-case fixes | ウェルカム演出の磨き上げ・修復失敗理由表示・境界修正 | 환영 애니메이션 다듬기, 복구 실패 원인 표시 및 경계 수정 | Mejoras en la bienvenida, motivo de error al reparar y correcciones |
 | [v1.1.1](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.1) | 2026-12-17 | 小文件拷卡大幅提速、全新欢迎开场与校验加固 | 小檔拷卡大幅提速、全新歡迎開場與校驗強化 | Faster small-file offloads, welcome intro & verification hardening | 小ファイル取り込み大幅高速化・ウェルカム演出・検証強化 | 소용량 파일 복사 대폭 가속, 환영 연출 및 검증 강화 | Volcados pequeños más rápidos, bienvenida y verificación reforzada |
