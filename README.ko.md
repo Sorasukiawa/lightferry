@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.4/Lightferry_1.1.4_aarch64.dmg"><strong>v1.1.4 다운로드 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.5/Lightferry_1.1.5_aarch64.dmg"><strong>v1.1.5 다운로드 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ko/guides/">사용 가이드</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.4">업데이트 내용</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.5">업데이트 내용</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ko/pricing/">구매</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">전체 버전</a>
 </p>
@@ -227,9 +227,9 @@ Shiguang 0.2.x에서 Lightferry 1.0으로 업데이트하면 유료 라이선스
 
 </details>
 
-## 현재 버전 · v1.1.4
+## 현재 버전 · v1.1.5
 
-v1.1.4에서는 프로젝트 상세 화면을 닫을 때 마무리 스프링 착지 애니메이션이 조기에 끊겨 목록으로 갑자기 전환되는 문제를 수정해 부드러운 감속 안착감을 복원했으며, v1.1.3의 트랙패드 관성 스크롤 차단·빠른 재오픈·동작 줄이기 보호 기능은 그대로 유지합니다. 1.0의 주요 내용:
+v1.1.5에서는 파일별 무결성 검증과 원본 보호를 그대로 유지하면서 카드 백업, 캐시 우회 읽기 검증, 아카이브 및 미디어 복사 엔진 성능을 대폭 개선했습니다. 대규모 프로젝트 목록 가상화로 화면 반응성과 다국어 글꼴 표시를 향상했으며, 프로젝트 상세 화면을 여는 도중 중단할 때 발생하던 무반응·중간 멈춤·본문 깜빡임 문제도 수정했습니다. 1.0의 주요 내용:
 
 - Shiguang이 Lightferry로 이름을 바꾸고 Apple Developer ID 서명과 공증을 완료했습니다.
 - 편집 프로젝트 연동: 카드 복사 검증을 통과하면 Final Cut Pro, DaVinci Resolve, Premiere Pro, CapCut으로 자동 전송하거나 프로젝트를 생성합니다.
@@ -237,7 +237,7 @@ v1.1.4에서는 프로젝트 상세 화면을 닫을 때 마무리 스프링 착
 - 한층 강화된 카드 검증: 캐시를 거치지 않는 전체 재읽기나 복사 중 검증을 선택할 수 있고, 완료 화면에서 포맷 가능 여부를 바로 알려 주며 ASC MHL도 내보낼 수 있습니다.
 - 완료 이메일 알림과 웹 라이선스 관리: 카드를 포맷해도 되는지 이메일로 알려 주고, 웹사이트에서 라이선스를 관리하거나 복구할 수 있습니다.
 
-[전체 릴리스 노트 읽기](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.4) · [전체 버전 보기](./VERSIONS.md)
+[전체 릴리스 노트 읽기](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.5) · [전체 버전 보기](./VERSIONS.md)
 
 <details>
 <summary>저장 드라이브 및 네트워크 폴더 안내</summary>

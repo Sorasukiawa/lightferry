@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.4/Lightferry_1.1.4_aarch64.dmg"><strong>下載 v1.1.4 · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.5/Lightferry_1.1.5_aarch64.dmg"><strong>下載 v1.1.5 · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-tw/guides/">使用指南</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.4">本次更新</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.5">本次更新</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/zh-tw/pricing/">購買</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">全部版本</a>
 </p>
@@ -227,9 +227,9 @@ XXH64 是內容差異檢查，不是加密簽名；通過後仍應人工抽查�
 
 </details>
 
-## 目前版本 · v1.1.4
+## 目前版本 · v1.1.5
 
-v1.1.4 修復專案詳情頁關閉時尾段彈簧回落動畫被提前截斷、直接瞬收硬切回專案列表的問題，恢復平滑減速落位手感，同時完整保留 v1.1.3 引入的觸控板慣性防穿透、快速重開與減少動態效果保護。1.0 的主要內容：
+v1.1.5 大幅最佳化拷卡寫入、無快取回讀校驗、歸檔與素材匯入底層效能（完整保留原有逐檔校驗與素材保護），新增百專案列表虛擬化並提升整體介面流暢度與多語字體排版，同時修復專案詳情頁展開半途打斷時的無回應、半空停滯與正文閃現問題。1.0 的主要內容：
 
 - 拾光更名為光渡，安裝包通過 Apple Developer ID 簽名與公證。
 - 剪輯專案銜接：拷卡驗證通過後自動送入或產生 Final Cut Pro、DaVinci Resolve、Premiere Pro 或 CapCut 專案。
@@ -237,7 +237,7 @@ v1.1.4 修復專案詳情頁關閉時尾段彈簧回落動畫被提前截斷、�
 - 更嚴格的拷卡驗證：可選略過快取完整回讀或邊拷邊驗，完成頁直接給出能否格式化的結論，並可匯出 ASC MHL 清單。
 - 拷完郵件通知與網頁授權管理：工作結束後寄信告知記憶卡能不能格式化，可在官網管理與找回授權。
 
-[完整版本說明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.4) · [所有版本](./VERSIONS.md)
+[完整版本說明](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.5) · [所有版本](./VERSIONS.md)
 
 <details>
 <summary>儲存裝置與網路資料夾</summary>
