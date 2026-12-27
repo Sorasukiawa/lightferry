@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.5/Lightferry_1.1.5_aarch64.dmg"><strong>v1.1.5 をダウンロード · Apple Silicon Mac</strong></a>
+  <a href="https://github.com/Sorasukiawa/lightferry/releases/download/v1.1.6/Lightferry_1.1.6_aarch64.dmg"><strong>v1.1.6 をダウンロード · Apple Silicon Mac</strong></a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ja/guides/">使い方</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.5">更新内容</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.6">更新内容</a>
   &nbsp;·&nbsp; <a href="https://lightferry.app/ja/pricing/">購入</a>
   &nbsp;·&nbsp; <a href="./VERSIONS.md">すべてのバージョン</a>
 </p>
@@ -227,9 +227,9 @@ XXH64 は内容の差を調べるもので、暗号学的な署名ではあり�
 
 </details>
 
-## 最新版 · v1.1.5
+## 最新版 · v1.1.6
 
-v1.1.5 では、ファイル単位の検証と素材保護を維持したまま、カード取り込み・キャッシュなし読み戻し検証・アーカイブ・素材コピーの基盤性能を大幅に向上しました。大規模プロジェクト一覧の仮想化と画面の滑らかさ・多言語タイポグラフィを改善し、プロジェクト詳細を開く途中で中断した際の無反応・途中停止・本文のちらつきも修正しています。1.0 の主な内容：
+v1.1.6 「タスク」で選び直したカードが事前チェックと取り込みに使われ、ドライブごとの読み戻しの進み具合や再検証後の結果を各画面で確認できます。ウインドウ幅を変えても一覧で見ていたプロジェクトを追いやすくなり、変換の再試行が速くなったほか、アーカイブの再試行後に最新の状態が表示されるようになりました。 1.0 の主な内容：
 
 - 拾光は光渡になり、Apple Developer ID による署名と公証に対応しました。
 - 編集プロジェクト連携：取り込みの検証後、Final Cut Pro・DaVinci Resolve・Premiere Pro・CapCut へ自動で送るか、プロジェクトを生成します。
@@ -237,7 +237,7 @@ v1.1.5 では、ファイル単位の検証と素材保護を維持したまま�
 - より厳密なカード検証：キャッシュを通さない完全読み戻しやコピー中の検証を選べ、完了画面で初期化してよいかをはっきり示し、ASC MHL も書き出せます。
 - 完了メール通知と Web でのライセンス管理：カードを初期化してよいかをメールで知らせ、ライセンスの管理や再発行はサイトで行えます。
 
-[詳しいリリースノート](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.5) · [すべてのバージョン](./VERSIONS.md)
+[詳しいリリースノート](https://github.com/Sorasukiawa/lightferry/releases/tag/v1.1.6) · [すべてのバージョン](./VERSIONS.md)
 
 <details>
 <summary>保存先とネットワークフォルダー</summary>
