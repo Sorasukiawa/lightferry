@@ -168,7 +168,7 @@ Lightferry es un pago único sin suscripción. La organización de proyectos y l
 | Plan | Precio | Incluye |
 | --- | --- | --- |
 | Gratis | $0 | Proyectos, historial, informes y preajustes siempre disponibles; 3 usos gratuitos por cada tipo de tarea, como volcado y copia, o archivo, sin límite de tiempo |
-| Licencia perpetua | US$59 (precio de lanzamiento de US$49 hasta el 1 de febrero de 2027 a las 23:59:59 (hora de Taipéi)) | 2 Mac a la vez, pago único, actualizaciones gratuitas, sin suscripción |
+| Licencia perpetua | US$49 (precio de lanzamiento de US$39 hasta el 1 de febrero de 2027 a las 23:59:59 (hora de Taipéi)) | Pago único para usarlo siempre en dos Mac a la vez. Actualizaciones habituales gratuitas, sin suscripción ni cuota anual |
 | Pase de 30 días | $10 / Mac | Se compra dentro de la app; no se renueva automáticamente |
 | Puesto adicional para Mac | $19 / Mac | Añade más Mac a un pedido perpetuo (cada licencia incluye 2 Mac, hasta 4 en total) |
 
@@ -223,7 +223,7 @@ Al actualizar de Shiguang 0.2.x a Lightferry 1.0 se pasa a licencia de pago, y c
 <details>
 <summary><strong>¿Es compatible con Intel o Windows? ¿Cuánto cuesta?</strong></summary>
 
-Actualmente solo es compatible con Mac con chip de Apple. Lightferry es un pago único: la organización de proyectos y los preajustes son gratis para siempre, cada tipo de tarea incluye 3 pruebas gratuitas y la licencia perpetua cuesta US$59 (precio de lanzamiento de US$49 hasta el 1 de febrero de 2027 a las 23:59:59 (hora de Taipéi)). Consulta [Precios](#precios).
+Actualmente solo es compatible con Mac con chip de Apple. Lightferry es un pago único: la organización de proyectos y los preajustes son gratis para siempre, cada tipo de tarea incluye 3 pruebas gratuitas y la licencia perpetua cuesta US$49 (precio de lanzamiento de US$39 hasta el 1 de febrero de 2027 a las 23:59:59 (hora de Taipéi)). Consulta [Precios](#precios).
 
 </details>
 
